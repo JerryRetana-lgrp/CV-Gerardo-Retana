@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Gerardo Retana | Arquitectura & Athletics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- HEADER / HERO SECTION -->
+    <header class="bg-gradient-to-r from-blue-900 via-blue-800 to-indigo-900 text-white py-12 md:py-20 px-6 shadow-xl">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-8">
+            <div class="w-40 h-40 rounded-full border-4 border-blue-400 overflow-hidden shadow-2xl bg-white flex-shrink-0 flex items-center justify-center">
+                <i data-lucide="user" class="w-20 h-20 text-slate-300"></i>
+            </div>
+            <div class="text-center md:text-left">
+                <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-2">Luis Gerardo Retana Padilla</h1>
+                <p class="text-xl md:text-2xl text-blue-200 font-light mb-6 uppercase tracking-wide">Arquitecto | Especialista Athletics Tec de Monterrey</p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 text-sm font-medium">
+                    <a href="tel:2441049403" class="flex items-center gap-2 bg-white/10 hover:bg-white/20 transition px-4 py-2 rounded-full border border-white/20">
+                        <i data-lucide="phone" class="w-4 h-4 text-blue-300"></i> 244 104 9403
+                    </a>
+                    <a href="mailto:luis.retanapa@udlap.mx" class="flex items-center gap-2 bg-white/10 hover:bg-white/20 transition px-4 py-2 rounded-full border border-white/20">
+                        <i data-lucide="mail" class="w-4 h-4 text-blue-300"></i> luis.retanapa@udlap.mx
+                    </a>
+                    <span class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full border border-white/20">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-blue-300"></i> Puebla, MX
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CARD -->
+    <main class="max-w-5xl mx-auto -mt-10 px-4 md:px-6 mb-20">
+        <div class="bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row min-h-[650px]">
+            
+            <!-- SIDEBAR NAVIGATION -->
+            <nav class="w-full md:w-72 bg-slate-100 p-6 space-y-2 border-r border-slate-200">
+                <button onclick="showTab('perfil', this)" class="tab-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl transition-all bg-blue-600 text-white shadow-lg shadow-blue-200 font-semibold">
+                    <i data-lucide="user-round" class="w-5 h-5"></i> Perfil Estratégico
+                </button>
+                <button onclick="showTab('experiencia', this)" class="tab-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-slate-600 hover:bg-slate-200 font-medium">
+                    <i data-lucide="briefcase" class="w-5 h-5"></i> Experiencia de Impacto
+                </button>
+                <button onclick="showTab('proyectos', this)" class="tab-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-slate-600 hover:bg-slate-200 font-medium">
+                    <i data-lucide="building-2" class="w-5 h-5"></i> Portafolio Técnico
+                </button>
+                <button onclick="showTab('habilidades', this)" class="tab-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-slate-600 hover:bg-slate-200 font-medium">
+                    <i data-lucide="check-circle-2" class="w-5 h-5"></i> Competencias
+                </button>
+                
+                <div class="pt-8 mt-8 border-t border-slate-200">
+                    <button onclick="window.print()" class="w-full py-3 bg-slate-800 text-white rounded-xl hover:bg-slate-900 transition flex items-center justify-center gap-2 text-sm font-bold">
+                        <i data-lucide="download" class="w-4 h-4"></i> Descargar PDF
+                    </button>
+                </div>
+            </nav>
+
+            <!-- CONTENT AREA -->
+            <div class="flex-1 p-8 md:p-12">
+                
+                <!-- TAB: PERFIL -->
+                <div id="perfil" class="tab-content active">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-6 flex items-center gap-3">
+                        Resumen Profesional
+                    </h2>
+                    <p class="text-lg text-slate-600 leading-relaxed mb-8">
+                        Arquitecto egresado de la <span class="font-bold text-blue-800">UDLAP</span> con una especialización única en el ciclo de vida de la infraestructura deportiva: desde la residencia y supervisión técnica hasta la operación estratégica de complejos de alto rendimiento para el <span class="font-bold text-blue-600">Tec de Monterrey</span>.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="p-6 border border-blue-100 rounded-2xl bg-blue-50/50">
+                            <i data-lucide="layout" class="w-8 h-8 text-blue-600 mb-3"></i>
+                            <h3 class="font-bold text-blue-900 text-xl mb-2">Visión de Diseño</h3>
+                            <p class="text-slate-600 text-sm">Especialista en coordinar proyectos donde la funcionalidad deportiva se encuentra con la excelencia arquitectónica.</p>
+                        </div>
+                        <div class="p-6 border border-emerald-100 rounded-2xl bg-emerald-50/50">
+                            <i data-lucide="zap" class="w-8 h-8 text-emerald-600 mb-3"></i>
+                            <h3 class="font-bold text-emerald-900 text-xl mb-2">Impacto Operativo</h3>
+                            <p class="text-slate-600 text-sm">Experto en liderar el 'Gameday' y la experiencia del usuario en instalaciones masivas institucionales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: EXPERIENCIA -->
+                <div id="experiencia" class="tab-content">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-8">Trayectoria Profesional</h2>
+                    <div class="space-y-10">
+                        <div class="relative pl-10 border-l-2 border-blue-100">
+                            <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-white shadow-lg shadow-blue-200">
+                                <i data-lucide="trophy" class="w-4 h-4"></i>
+                            </div>
+                            <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+                                <h3 class="text-xl font-bold text-slate-800">Especialista de Athletics</h3>
+                                <span class="text-xs font-bold text-blue-600 bg-blue-50 px-3 py-1 rounded-full uppercase tracking-widest">2024 - ACTUALIDAD</span>
+                            </div>
+                            <h4 class="text-lg text-blue-800 font-semibold mb-3">Tecnológico de Monterrey, Campus Puebla</h4>
+                            <ul class="space-y-3 text-slate-600">
+                                <li class="flex gap-2"><i data-lucide="chevron-right" class="w-5 h-5 text-blue-400 shrink-0"></i> Orquestación técnica para campeonatos nacionales (Liga ABE / CONADEIP).</li>
+                                <li class="flex gap-2"><i data-lucide="chevron-right" class="w-5 h-5 text-blue-400 shrink-0"></i> Implementación de ticketing digital para eventos de +3,000 personas.</li>
+                            </ul>
+                        </div>
+
+                        <div class="relative pl-10 border-l-2 border-slate-100">
+                            <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center text-slate-600">
+                                <i data-lucide="hard-hat" class="w-4 h-4"></i>
+                            </div>
+                            <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+                                <h3 class="text-xl font-bold text-slate-800">Encargado de Obra / Arquitecto</h3>
+                                <span class="text-xs font-bold text-slate-500 bg-slate-50 px-3 py-1 rounded-full uppercase tracking-widest">2024 - ACTUALIDAD</span>
+                            </div>
+                            <h4 class="text-lg text-slate-600 font-semibold mb-3">DALORCA S.A de C.V</h4>
+                            <p class="text-sm text-slate-500 mb-3 italic">Control de presupuestos (NEODATA) y supervisión técnica en acabados de alta gama.</p>
+                        </div>
+
+                        <div class="relative pl-10 border-l-2 border-slate-100">
+                            <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center text-slate-600">
+                                <i data-lucide="building" class="w-4 h-4"></i>
+                            </div>
+                            <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+                                <h3 class="text-xl font-bold text-slate-800">Arquitecto Supervisor / Residente</h3>
+                                <span class="text-xs font-bold text-slate-500 bg-slate-50 px-3 py-1 rounded-full uppercase tracking-widest">2023 - 2024</span>
+                            </div>
+                            <h4 class="text-lg text-slate-600 font-semibold mb-3">MAPAM / KM Arquitectura</h4>
+                            <p class="text-sm text-slate-500">Residencia en proyectos de gran escala: AQUADOME y SPEC Sports Plaza.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: PROYECTOS -->
+                <div id="proyectos" class="tab-content">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-8 text-center md:text-left">Portafolio de Proyectos</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="group p-6 border-2 border-slate-100 rounded-2xl hover:border-blue-500 hover:shadow-xl transition-all duration-300">
+                            <span class="text-[10px] font-bold text-blue-500 uppercase tracking-[2px] mb-2 block">Infraestructura</span>
+                            <h3 class="text-xl font-bold text-slate-800 mb-2">AQUADOME</h3>
+                            <p class="text-sm text-slate-500">Residencia de obra en complejo acuático especializado.</p>
+                            <div class="mt-6 flex items-center gap-2 text-blue-600 text-xs font-bold opacity-0 group-hover:opacity-100 transition-opacity">
+                                VER DETALLES <i data-lucide="external-link" class="w-3 h-3"></i>
+                            </div>
+                        </div>
+                        <div class="group p-6 border-2 border-slate-100 rounded-2xl hover:border-blue-500 hover:shadow-xl transition-all duration-300">
+                            <span class="text-[10px] font-bold text-emerald-500 uppercase tracking-[2px] mb-2 block">Deportivo / Retail</span>
+                            <h3 class="text-xl font-bold text-slate-800 mb-2">SPEC / Sports Plaza</h3>
+                            <p class="text-sm text-slate-500">Supervisión técnica de locales comerciales deportivos.</p>
+                            <div class="mt-6 flex items-center gap-2 text-blue-600 text-xs font-bold opacity-0 group-hover:opacity-100 transition-opacity">
+                                VER DETALLES <i data-lucide="external-link" class="w-3 h-3"></i>
+                            </div>
+                        </div>
+                        <div class="group p-6 border-2 border-slate-100 rounded-2xl hover:border-blue-500 hover:shadow-xl transition-all duration-300">
+                            <span class="text-[10px] font-bold text-indigo-500 uppercase tracking-[2px] mb-2 block">Salud</span>
+                            <h3 class="text-xl font-bold text-slate-800 mb-2">Clínica FIXEN</h3>
+                            <p class="text-sm text-slate-500">Remodelación integral y optimización de espacios clínicos.</p>
+                        </div>
+                        <div class="group p-6 border-2 border-slate-100 rounded-2xl hover:border-blue-500 hover:shadow-xl transition-all duration-300 text-center flex flex-col justify-center items-center bg-slate-50">
+                             <i data-lucide="plus-circle" class="w-10 h-10 text-slate-300 mb-2"></i>
+                             <p class="text-xs font-bold text-slate-400">Ver más proyectos residenciales y deportivos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: HABILIDADES -->
+                <div id="habilidades" class="tab-content">
+                    <h2 class="text-3xl font-bold text-slate-800 mb-8">Competencias & Educación</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                        <div class="space-y-6">
+                            <h3 class="text-sm font-bold text-blue-600 uppercase tracking-widest border-b pb-2">Software Arquitectónico</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <div class="flex justify-between text-xs font-bold mb-1"><span>AUTOCAD</span><span>100%</span></div>
+                                    <div class="w-full bg-slate-100 h-2 rounded-full"><div class="bg-blue-600 h-full w-[100%] rounded-full"></div></div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-xs font-bold mb-1"><span>NEODATA</span><span>95%</span></div>
+                                    <div class="w-full bg-slate-100 h-2 rounded-full"><div class="bg-blue-600 h-full w-[95%] rounded-full"></div></div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-xs font-bold mb-1"><span>REVIT / BIM</span><span>90%</span></div>
+                                    <div class="w-full bg-slate-100 h-2 rounded-full"><div class="bg-blue-600 h-full w-[90%] rounded-full"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-8">
+                            <div>
+                                <h3 class="text-sm font-bold text-blue-600 uppercase tracking-widest border-b pb-2 mb-4">Educación</h3>
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="graduation-cap" class="w-6 h-6 text-slate-400"></i>
+                                    <div>
+                                        <p class="font-bold text-slate-800">Lic. en Arquitectura</p>
+                                        <p class="text-sm text-slate-500">UDLAP | 2017 - 2023</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-sm font-bold text-blue-600 uppercase tracking-widest border-b pb-2 mb-4">Idiomas</h3>
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="languages" class="w-6 h-6 text-slate-400"></i>
+                                    <div>
+                                        <p class="font-bold text-slate-800">Inglés</p>
+                                        <p class="text-sm text-slate-500">Intermedio Avanzado (B2+)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center pb-12">
+        <p class="text-slate-400 text-xs">Diseño Estratégico | Luis Gerardo Retana Padilla &copy; 2024</p>
+    </footer>
+
+    <script>
+        // Inicializar iconos
+        lucide.createIcons();
+
+        // Lógica de pestañas
+        function showTab(tabId, btn) {
+            // Ocultar todos los contenidos
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Mostrar el seleccionado
+            document.getElementById(tabId).classList.add('active');
+
+            // Actualizar botones
+            document.querySelectorAll('.tab-btn').forEach(b => {
+                b.classList.remove('bg-blue-600', 'text-white', 'shadow-lg', 'shadow-blue-200', 'font-semibold');
+                b.classList.add('text-slate-600', 'hover:bg-slate-200', 'font-medium');
+            });
+
+            btn.classList.add('bg-blue-600', 'text-white', 'shadow-lg', 'shadow-blue-200', 'font-semibold');
+            btn.classList.remove('text-slate-600', 'hover:bg-slate-200', 'font-medium');
+        }
+    </script>
+</body>
+</html>
